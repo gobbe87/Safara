@@ -15,7 +15,7 @@ Nuova versione statica di [safarapavia.com](https://www.safarapavia.com/): una s
 
 ## Modifiche frequenti
 
-- **Menu**: in `index.html`, dentro `<div class="panels">`. Ogni voce è un `<li><h4>Nome</h4><p>ingredienti</p></li>`. Sul sito il menu è volutamente senza prezzi; `Menu_Safara.pdf` (con i prezzi) non è più linkato dalla pagina ma resta raggiungibile per i QR code: quando cambia, sostituiscilo mantenendo lo stesso nome.
+- **Menu**: in `index.html`, dentro `<div class="panels">`. Ogni voce è un `<li><h4>Nome</h4><p>ingredienti</p></li>`. In pagina il menu è volutamente senza prezzi; il listino completo è `Menu_Safara.pdf`, linkato dal pulsante «Menu in PDF» e dal piè di pagina. Per aggiornarlo basta sostituire il file mantenendo lo stesso nome: link e QR code restano validi.
 - **Domande frequenti**: le risposte compaiono due volte in `index.html`, nella sezione `#faq` e nel blocco `FAQPage` dei dati strutturati: vanno tenute uguali.
 - **Orari**: vanno aggiornati in quattro punti — la tabella `#hours`, il blocco `openingHoursSpecification` e la risposta sugli orari nelle domande frequenti in `index.html`, e l’elenco `HOURS` in cima a `js/main.js` (da cui dipende l’indicatore «Aperto ora»).
 - **Numero WhatsApp, profilo Instagram, indirizzo della mappa**: costanti in cima a `js/main.js`; i link nei testi sono in `index.html`.
