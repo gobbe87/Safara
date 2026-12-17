@@ -18,6 +18,31 @@
   ];
 
   var doc = document;
+  var EN = doc.documentElement.lang === 'en';
+  // Testi usati dallo script, in italiano e in inglese (pagina /en/)
+  var T = EN ? {
+    openUntil: 'Open now · until ', closedUntil: 'Closed now · opens at ',
+    navOpen: 'Open the navigation menu', navClose: 'Close the navigation menu',
+    errName: 'Please enter your name.', errDay: 'Please choose a date.', errPast: 'The date you chose has already passed.',
+    errTime: 'Please choose a time.', errGuests: 'Please tell us how many you are.',
+    dateLocale: 'en-GB', at: ' at ',
+    msgHello: 'Hi Safarà! I’d like to book.', msgName: 'Name', msgWhen: 'When', msgGuests: 'Guests', msgOccasion: 'Occasion', msgNotes: 'Notes',
+    shareTitle: 'Safarà Cocktail Bar — Pavia', shareText: 'See you at Safarà? Strada Nuova 30/C, Pavia.',
+    copied: 'Link copied!', copyPrompt: 'Copy the link:',
+    igLink: 'See @safara_cocktail_bar on Instagram', igError: 'The posts could not be loaded: open the profile on Instagram',
+    mapTitle: 'Map: Safarà Cocktail Bar, Strada Nuova 30/C, Pavia'
+  } : {
+    openUntil: 'Aperto ora · fino alle ', closedUntil: 'Chiuso ora · apriamo alle ',
+    navOpen: 'Apri il menu di navigazione', navClose: 'Chiudi il menu di navigazione',
+    errName: 'Scrivi il tuo nome.', errDay: 'Scegli il giorno.', errPast: 'Il giorno scelto è già passato.',
+    errTime: 'Scegli l’ora.', errGuests: 'Indica in quanti siete.',
+    dateLocale: 'it-IT', at: ' alle ',
+    msgHello: 'Ciao Safarà! Vorrei prenotare.', msgName: 'Nome', msgWhen: 'Quando', msgGuests: 'Persone', msgOccasion: 'Occasione', msgNotes: 'Note',
+    shareTitle: 'Safarà Cocktail Bar — Pavia', shareText: 'Ci vediamo al Safarà? Strada Nuova 30/C, Pavia.',
+    copied: 'Link copiato!', copyPrompt: 'Copia il link:',
+    igLink: 'Vedi il profilo @safara_cocktail_bar su Instagram', igError: 'Non riesco a caricare i post: apri il profilo su Instagram',
+    mapTitle: 'Mappa: Safarà Cocktail Bar, Strada Nuova 30/C, Pavia'
+  };
   var $ = function (s, root) { return (root || doc).querySelector(s); };
   var $$ = function (s, root) { return Array.prototype.slice.call((root || doc).querySelectorAll(s)); };
   doc.documentElement.classList.add('js');
@@ -53,13 +78,13 @@
 
     if (now.min + 1440 < HOURS[yesterday][1]) {          // dopo mezzanotte, ancora aperti da ieri
       state = 'open'; serviceDay = yesterday;
-      label = 'Aperto ora · fino alle ' + fmt(HOURS[yesterday][1]);
+      label = T.openUntil + fmt(HOURS[yesterday][1]);
     } else if (now.min >= HOURS[now.day][0]) {           // serata in corso
       state = 'open'; serviceDay = now.day;
-      label = 'Aperto ora · fino alle ' + fmt(HOURS[now.day][1]);
+      label = T.openUntil + fmt(HOURS[now.day][1]);
     } else {                                             // prima dell'apertura
       state = 'closed'; serviceDay = now.day;
-      label = 'Chiuso ora · apriamo alle ' + fmt(HOURS[now.day][0]);
+      label = T.closedUntil + fmt(HOURS[now.day][0]);
     }
     el.dataset.state = state;
     txt.textContent = label;
@@ -75,7 +100,7 @@
   function setNav(open) {
     nav.classList.toggle('open', open);
     burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Chiudi il menu di navigazione' : 'Apri il menu di navigazione');
+    burger.setAttribute('aria-label', open ? T.navClose : T.navOpen);
     doc.body.style.overflow = open ? 'hidden' : '';
   }
   burger.addEventListener('click', function () { setNav(!nav.classList.contains('open')); });
@@ -167,11 +192,11 @@
       var f = form.elements;
       var nome = f.nome.value.trim();
       var problem = '';
-      if (!nome) problem = 'Scrivi il tuo nome.';
-      else if (!f.giorno.value) problem = 'Scegli il giorno.';
-      else if (f.giorno.value < giorno.min) problem = 'Il giorno scelto è già passato.';
-      else if (!f.ora.value) problem = 'Scegli l’ora.';
-      else if (!(Number(f.persone.value) >= 1)) problem = 'Indica in quanti siete.';
+      if (!nome) problem = T.errName;
+      else if (!f.giorno.value) problem = T.errDay;
+      else if (f.giorno.value < giorno.min) problem = T.errPast;
+      else if (!f.ora.value) problem = T.errTime;
+      else if (!(Number(f.persone.value) >= 1)) problem = T.errGuests;
       if (problem) {
         err.textContent = problem;
         err.hidden = false;
@@ -180,15 +205,15 @@
       err.hidden = true;
 
       var d = new Date(f.giorno.value + 'T12:00:00');
-      var data = d.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' });
+      var data = d.toLocaleDateString(T.dateLocale, { weekday: 'long', day: 'numeric', month: 'long' });
       var n = Number(f.persone.value);
-      var msg = 'Ciao Safarà! Vorrei prenotare.\n' +
-        '• Nome: ' + nome + '\n' +
-        '• Quando: ' + data + ' alle ' + f.ora.value + '\n' +
-        '• Persone: ' + n + '\n' +
-        '• Occasione: ' + f.occasione.value;
+      var msg = T.msgHello + '\n' +
+        '• ' + T.msgName + ': ' + nome + '\n' +
+        '• ' + T.msgWhen + ': ' + data + T.at + f.ora.value + '\n' +
+        '• ' + T.msgGuests + ': ' + n + '\n' +
+        '• ' + T.msgOccasion + ': ' + f.occasione.value;
       var note = f.note.value.trim();
-      if (note) msg += '\n• Note: ' + note;
+      if (note) msg += '\n• ' + T.msgNotes + ': ' + note;
       window.open('https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
     });
   }
@@ -198,8 +223,8 @@
   if (share) {
     share.addEventListener('click', function () {
       var data = {
-        title: 'Safarà Cocktail Bar — Pavia',
-        text: 'Ci vediamo al Safarà? Strada Nuova 30/C, Pavia.',
+        title: T.shareTitle,
+        text: T.shareText,
         url: (doc.querySelector('link[rel="canonical"]') || {}).href || location.href
       };
       if (navigator.share) {
@@ -208,13 +233,13 @@
       }
       var done = function () {
         var old = share.lastChild.textContent;
-        share.lastChild.textContent = 'Link copiato!';
+        share.lastChild.textContent = T.copied;
         setTimeout(function () { share.lastChild.textContent = old; }, 2200);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(data.url).then(done, function () { window.prompt('Copia il link:', data.url); });
+        navigator.clipboard.writeText(data.url).then(done, function () { window.prompt(T.copyPrompt, data.url); });
       } else {
-        window.prompt('Copia il link:', data.url);
+        window.prompt(T.copyPrompt, data.url);
       }
     });
   }
@@ -232,7 +257,7 @@
     a.href = INSTAGRAM;
     a.target = '_blank';
     a.rel = 'noopener';
-    a.textContent = 'Vedi il profilo @safara_cocktail_bar su Instagram';
+    a.textContent = T.igLink;
     bq.appendChild(a);
     box.appendChild(bq);
     ig.replaceChildren(box);
@@ -244,7 +269,7 @@
     var s = doc.createElement('script');
     s.async = true;
     s.src = 'https://www.instagram.com/embed.js';
-    s.onerror = function () { a.textContent = 'Non riesco a caricare i post: apri il profilo su Instagram'; };
+    s.onerror = function () { a.textContent = T.igError; };
     doc.body.appendChild(s);
   }
   if (igBtn) {
@@ -268,7 +293,7 @@
   if (mapBtn) {
     mapBtn.addEventListener('click', function () {
       var f = doc.createElement('iframe');
-      f.title = 'Mappa: Safarà Cocktail Bar, Strada Nuova 30/C, Pavia';
+      f.title = T.mapTitle;
       f.loading = 'lazy';
       f.referrerPolicy = 'no-referrer-when-downgrade';
       f.src = 'https://www.google.com/maps?q=' + encodeURIComponent(MAP_QUERY) + '&z=17&output=embed';

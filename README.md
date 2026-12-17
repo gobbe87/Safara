@@ -11,9 +11,13 @@ Nuova versione statica di [safarapavia.com](https://www.safarapavia.com/): una s
 | `js/main.js` | Stato aperto/chiuso, schede del menu, prenotazione WhatsApp, Instagram, mappa |
 | `assets/img/`, `assets/fonts/` | Immagini ottimizzate (WebP) e font ospitati in locale |
 | `Menu_Safara.pdf`, `Elenco_aiuti_ricevuti_Le_Iene.pdf` | Stessi indirizzi del vecchio sito, così link e QR code esistenti continuano a funzionare |
+| `en/index.html` | Versione inglese, generata da `index.html` con `tools/build_en.py` (non modificarla a mano) |
+| `tools/build_en.py` | Traduzioni e generatore della pagina inglese |
 | `wpsafara/` | Reindirizzamenti dai vecchi indirizzi WordPress |
 
 ## Modifiche frequenti
+
+**Dopo ogni modifica a `index.html` rigenera la versione inglese** con `python3 tools/build_en.py`. Se hai cambiato un testo, lo script si ferma e indica la frase da aggiornare nell’elenco delle traduzioni dentro `tools/build_en.py`. I testi mostrati dallo script (stato aperto/chiuso, messaggio WhatsApp) sono in cima a `js/main.js`, in entrambe le lingue.
 
 - **Menu**: in `index.html`, dentro `<div class="panels">`. Ogni voce è un `<li><h4>Nome</h4><p>ingredienti</p></li>`. In pagina il menu è volutamente senza prezzi; il listino completo è `Menu_Safara.pdf`, linkato dal pulsante «Menu in PDF» e dal piè di pagina. Per aggiornarlo basta sostituire il file mantenendo lo stesso nome: link e QR code restano validi.
 - **Domande frequenti**: le risposte compaiono due volte in `index.html`, nella sezione `#faq` e nel blocco `FAQPage` dei dati strutturati: vanno tenute uguali.
