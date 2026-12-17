@@ -189,6 +189,25 @@ h1 .thin { display: block; white-space: nowrap; }
 .feste > p:not(.eyebrow) { margin: 26px auto 34px; max-width: 34em; color: #d0c9bd; }
 .feste .cta { justify-content: center; }
 
+/* ---------- recensioni ---------- */
+.rating { display: flex; align-items: center; gap: 16px; padding: 12px 20px; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; transition: border-color .2s; }
+.rating:hover { border-color: var(--ink); }
+.rating b { font: 700 3rem/1 var(--slab); }
+.rating small { display: block; margin-top: 6px; font-size: .8rem; color: var(--muted); }
+.stars { display: inline-flex; gap: 3px; }
+.stars svg { width: 18px; height: 18px; }
+.stars .on { color: #f5b83d; }
+.stars .off { color: var(--line); }
+.stars-avg { position: relative; display: block; width: 102px; height: 18px; background: var(--line); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.6l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9z'/%3E%3C/svg%3E") 0 0 / 20.4px 18px repeat-x; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.6l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6l-5.9 3.2 1.2-6.6L2.5 9.6l6.6-.9z'/%3E%3C/svg%3E") 0 0 / 20.4px 18px repeat-x; }
+.stars-avg span { position: absolute; inset: 0 auto 0 0; background: #f5b83d; }
+.reviews { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.reviews li { display: flex; flex-direction: column; gap: 16px; padding: clamp(20px, 3vw, 30px); background: var(--bg-3); border: 1px solid var(--line); border-radius: var(--r); }
+.reviews blockquote { margin: 0; flex: 1; font-size: .98rem; color: #ddd6ca; }
+.who { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .9rem; }
+.who span { font-size: .78rem; color: var(--muted); }
+.rev-cta { margin: 28px 0 18px; }
+@media (max-width: 900px) { .reviews { grid-template-columns: 1fr; } }
+
 /* ---------- team ---------- */
 .team { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 72px); align-items: center; }
 .people { display: grid; gap: 18px; }

@@ -85,6 +85,19 @@ TEXT = [
     ("Organizza la tua festa", "Plan your party", 1),
     ("Chiamaci", "Call us", 1),
 
+    ('<p class="eyebrow">Recensioni</p>', '<p class="eyebrow">Reviews</p>', 1),
+    ('<span class="thin">Dicono</span> di noi', '<span class="thin">What people</span> say', 1),
+    ('aria-label="4,4 su 5: 563 recensioni su Google"', 'aria-label="4.4 out of 5: 563 reviews on Google"', 1),
+    ("<b>4,4</b>", "<b>4.4</b>", 1),
+    ("<small>563 recensioni su Google</small>", "<small>563 reviews on Google</small>", 1),
+    ('aria-label="5 stelle su 5"', 'aria-label="5 stars out of 5"', 2),
+    ('aria-label="4 stelle su 5"', 'aria-label="4 stars out of 5"', 1),
+    ("Leggi tutte le recensioni", "Read all reviews", 1),
+    ("Lascia una recensione", "Leave a review", 1),
+    ("Estratti di recensioni pubblicate su Google. Valutazione media e numero di recensioni aggiornati a dicembre 2026.",
+     "Excerpts from reviews published on Google, shown in the original Italian. Average rating and number of reviews as of December 2026.", 1),
+    ("Scheda del locale, foto e recensioni", "Our listing, photos and reviews", 1),
+
     ("Dietro al bancone", "Behind the counter", 1),
     ('<span class="thin">Ecco il</span> nostro team', '<span class="thin">Meet</span> our team', 1),
     ("Il team del Safarà in posa con le magliette del locale", "The Safarà team posing in the bar’s T-shirts", 1),
@@ -123,7 +136,6 @@ TEXT = [
     ("Eventi e aggiornamenti", "Events and updates", 1),
     ("Scrivici in chat", "Chat with us", 1),
     ("Info e prenotazioni al volo", "Quick info and bookings", 1),
-    ("Leggi o lascia una recensione", "Read or leave a review", 1),
 
     ("Domande frequenti", "Frequently asked questions", 1),
     ('<span class="thin">Buono a</span> sapersi', '<span class="thin">Good to</span> know', 1),
@@ -277,7 +289,8 @@ def main():
     s = re.sub(r'\b(href|src)="([^"]+)"', fix, s)
     s = re.sub(r'srcset="([^"]+)"', lambda m: 'srcset="' + ", ".join("../" + p.strip() for p in m.group(1).split(",")) + '"', s)
 
-    leftovers = re.findall(r"[^<>]*\b(?:dalle|della|nostro|siamo|tutti i giorni)\b[^<>]*", s.split("</head>")[1])
+    body = re.sub(r'<blockquote lang="it">.*?</blockquote>', "", s.split("</head>")[1], flags=re.S)  # le recensioni restano in italiano
+    leftovers = re.findall(r"[^<>]*\b(?:dalle|della|nostro|siamo|tutti i giorni)\b[^<>]*", body)
     if leftovers:
         fail("testo italiano rimasto nella pagina inglese: %r" % leftovers[:3])
 

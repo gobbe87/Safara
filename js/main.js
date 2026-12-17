@@ -4,7 +4,7 @@
 
   var WHATSAPP = '393356435890';
   var INSTAGRAM = 'https://www.instagram.com/safara_cocktail_bar/';
-  var MAP_QUERY = 'Safarà Cocktail Bar, Strada Nuova 30/C, 27100 Pavia';
+  var MAP_QUERY = 'Safarà Cafè, Strada Nuova 30/C, 27100 Pavia'; // nome della scheda Google del locale
   // Orari: [apertura, chiusura] in minuti dalla mezzanotte del giorno di apertura.
   // Indice 0 = domenica. La chiusura oltre 1440 cade nel giorno successivo.
   var HOURS = [
