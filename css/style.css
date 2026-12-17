@@ -145,6 +145,13 @@ h1 .thin { display: block; white-space: nowrap; }
 .frame img { width: 100%; border-radius: var(--r); box-shadow: 14px 14px 0 -1.5px var(--under), 14px 14px 0 0 var(--red); }
 .frame figcaption { margin-top: 32px; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
 
+.collage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); grid-template-rows: 1fr 1fr auto; gap: 14px; }
+.collage img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--r); }
+.collage .c-main { grid-column: 2; grid-row: 1 / 3; aspect-ratio: 2 / 3; box-shadow: 14px 14px 0 -1.5px var(--bg), 14px 14px 0 0 var(--red); }
+.collage .c-a { grid-column: 1; grid-row: 1; }
+.collage .c-b { grid-column: 1; grid-row: 2; }
+.collage figcaption { grid-column: 1 / -1; margin-top: 18px; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--muted); }
+.collage { padding-right: 14px; }
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 36px !important; padding-top: 28px; border-top: 1px solid var(--line); }
 .facts b { display: block; font: 700 clamp(1.7rem, 4vw, 2.5rem)/1 var(--slab); }
 .facts span { display: block; margin-top: 8px; font-size: .8rem; color: var(--muted); line-height: 1.35; }

@@ -64,7 +64,10 @@ TEXT = [
     ("<span>chiusura venerdì e sabato</span>", "<span>closing time on Fridays and Saturdays</span>", 1),
     ("Bozzetto ad acquerello del concept del Safarà: il bancone, gli sgabelli e l’illustrazione del cocktail sulla parete",
      "Watercolour sketch of the Safarà concept: the bar counter, the stools and the cocktail illustration on the wall", 1),
-    ("Il concept del locale", "The concept behind the bar", 1),
+    ("Il murale del Safarà dipinto sul muro di mattoni bianchi: la pin-up dai capelli blu nel grande bicchiere di fragole",
+     "The Safarà mural painted on the white brick wall: the blue-haired pin-up in the tall glass of strawberries", 1),
+    ("Dettaglio del murale: l’etichetta con la scritta Safarà dipinta a mano", "Detail of the mural: the hand-painted Safarà label", 1),
+    ("Dal bozzetto al muro: il murale del Safarà", "From sketch to wall: the Safarà mural", 1),
 
     ("Tutti i giorni in Strada Nuova", "Every day on Strada Nuova", 1),
     ('<h2>Aperitivo <span class="thin">a Pavia</span></h2>', '<h2>Aperitivo <span class="thin">in Pavia</span></h2>', 1),
