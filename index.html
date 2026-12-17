@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Safarà Cocktail Bar Pavia — Drinks & Cocktails in Strada Nuova</title>
-<meta name="description" content="Safarà è il cocktail bar di Strada Nuova 30/C a Pavia. Aperto tutti i giorni dalle 18:00: cocktail, aperitivo fino alle 21:30, feste di laurea e di compleanno.">
+<title>Safarà — Cocktail Bar a Pavia | Aperitivo e feste di laurea in Strada Nuova</title>
+<meta name="description" content="Safarà è il cocktail bar di Strada Nuova 30/C, nel centro di Pavia. Aperto tutti i giorni dalle 18:00: cocktail, aperitivo fino alle 21:30, feste di laurea e di compleanno. Prenota su WhatsApp.">
 <meta name="theme-color" content="#161514">
 <link rel="canonical" href="https://www.safarapavia.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Safarà Cocktail Bar">
-<meta property="og:title" content="Safarà Cocktail Bar — Pavia">
+<meta property="og:title" content="Safarà — Cocktail Bar a Pavia">
 <meta property="og:description" content="Low lights / tall glasses. Cocktail, aperitivo e feste in Strada Nuova 30/C. Aperto tutti i giorni dalle 18:00.">
 <meta property="og:url" content="https://www.safarapavia.com/">
 <meta property="og:image" content="https://www.safarapavia.com/assets/img/og.jpg">
@@ -27,29 +27,129 @@
 
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "BarOrPub",
-  "name": "Safarà Cocktail Bar",
-  "url": "https://www.safarapavia.com/",
-  "image": "https://www.safarapavia.com/assets/img/og.jpg",
-  "telephone": "+39 335 6435890",
-  "menu": "https://www.safarapavia.com/Menu_Safara.pdf",
-  "address": {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BarOrPub",
+   "@id": "https://www.safarapavia.com/#bar",
+   "name": "Safarà Cocktail Bar",
+   "alternateName": "Safarà",
+   "description": "Cocktail bar in Strada Nuova, nel centro di Pavia: cocktail, aperitivo tutti i giorni dalle 18:00 alle 21:30, feste di laurea e di compleanno.",
+   "url": "https://www.safarapavia.com/",
+   "image": "https://www.safarapavia.com/assets/img/og.jpg",
+   "logo": "https://www.safarapavia.com/assets/img/apple-touch-icon.png",
+   "telephone": "+39 335 6435890",
+   "servesCuisine": [
+    "Cocktail",
+    "Aperitivo"
+   ],
+   "acceptsReservations": true,
+   "hasMenu": "https://www.safarapavia.com/#menu",
+   "hasMap": "https://www.google.com/maps/search/?api=1&query=Safar%C3%A0%20Cocktail%20Bar%2C%20Strada%20Nuova%2030%2FC%2C%20Pavia",
+   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Strada Nuova 30/C",
     "postalCode": "27100",
     "addressLocality": "Pavia",
     "addressRegion": "PV",
     "addressCountry": "IT"
-  },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Sunday"], "opens": "18:00", "closes": "01:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday","Saturday"], "opens": "18:00", "closes": "03:00" }
-  ],
-  "sameAs": [
+   },
+   "areaServed": {
+    "@type": "City",
+    "name": "Pavia"
+   },
+   "openingHoursSpecification": [
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Sunday"
+     ],
+     "opens": "18:00",
+     "closes": "01:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "dayOfWeek": [
+      "Friday",
+      "Saturday"
+     ],
+     "opens": "18:00",
+     "closes": "03:00"
+    }
+   ],
+   "sameAs": [
     "https://www.instagram.com/safara_cocktail_bar/",
     "https://www.facebook.com/safaracafepavia"
-  ]
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://www.safarapavia.com/#website",
+   "url": "https://www.safarapavia.com/",
+   "name": "Safarà Cocktail Bar",
+   "inLanguage": "it-IT",
+   "publisher": {
+    "@id": "https://www.safarapavia.com/#bar"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Dove si trova il Safarà?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In Strada Nuova 30/C, nel centro storico di Pavia (27100)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quali sono gli orari di apertura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Siamo aperti tutti i giorni dalle 18:00. Da domenica a giovedì chiudiamo all’1:00, venerdì e sabato alle 3:00."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Fate l’aperitivo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, tutti i giorni dalle 18:00 alle 21:30: ordini da bere e aggiungi la formula aperitivo, disponibile anche in versione baby."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Si può prenotare un tavolo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì. Puoi scriverci su WhatsApp dal modulo di prenotazione di questa pagina oppure chiamare Davide (335 643 5890) o Stefano (338 595 2124)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Organizzate feste di laurea e di compleanno?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sì, organizziamo feste di laurea e di compleanno. Scrivici quanti siete e la data: ti rispondiamo con la proposta più adatta."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Avete cocktail analcolici e opzioni senza glutine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In carta trovi otto cocktail analcolici, una birra analcolica e una IPA artigianale senza glutine del Birrificio Oltrepò. Per allergie o intolleranze chiedi al bancone."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
@@ -75,10 +175,10 @@
     <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu di navigazione"><span></span><span></span></button>
     <nav id="nav" aria-label="Principale">
       <a href="#locale">Il locale</a>
-      <a href="#menu">Menu</a>
       <a href="#aperitivo">Aperitivo</a>
       <a href="#feste">Feste</a>
       <a href="#team">Team</a>
+      <a href="#menu">Menu</a>
       <a href="#social">Social</a>
       <a href="#contatti">Contatti</a>
       <a class="btn btn-sm" href="#prenota">Prenota</a>
@@ -92,7 +192,7 @@
   <div class="wrap hero-in">
     <div class="hero-txt">
       <p class="status" id="status" data-state="unknown"><span class="dot"></span><span id="status-txt">Aperto tutti i giorni dalle 18:00</span></p>
-      <h1><span class="thin">Low lights</span><span class="slash">/</span> tall glasses.</h1>
+      <h1><span class="kicker">Safarà · Cocktail bar a Pavia</span><span class="thin">Low lights</span><span class="slash">/</span> tall glasses.</h1>
       <p class="lead">Safarà è il cocktail bar di <strong>Strada Nuova</strong>, nel cuore di Pavia. Drink fatti come si deve, aperitivo fino alle 21:30 e serate che finiscono tardi.</p>
       <div class="cta">
         <a class="btn" href="#prenota"><svg><use href="#i-wa"/></svg>Prenota un tavolo</a>
@@ -139,124 +239,13 @@
   </div>
 </section>
 
-<section class="sec sec-alt" id="menu">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div>
-        <p class="eyebrow">La carta</p>
-        <h2><span class="thin">Drinks</span> &amp; Cocktails</h2>
-      </div>
-      <a class="btn btn-ghost" href="Menu_Safara.pdf" target="_blank" rel="noopener"><svg><use href="#i-dl"/></svg>Menu in PDF</a>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Sezioni del menu">
-      <button role="tab" id="t-cocktail" aria-controls="m-cocktail" aria-selected="true">Cocktail</button>
-      <button role="tab" id="t-analcolici" aria-controls="m-analcolici" aria-selected="false">Analcolici</button>
-      <button role="tab" id="t-birre" aria-controls="m-birre" aria-selected="false">Birre</button>
-      <button role="tab" id="t-vino" aria-controls="m-vino" aria-selected="false">Vino &amp; Bollicine</button>
-      <button role="tab" id="t-altro" aria-controls="m-altro" aria-selected="false">Altro</button>
-    </div>
-    <div class="panels">
-      <div class="panel" id="m-cocktail" role="tabpanel" aria-labelledby="t-cocktail">
-      <div class="mhead"><h3>Cocktail</h3><span class="mprice">7,00 €</span></div>
-      <ul class="drinks">
-        <li><h4>White Negroni</h4><p>biancosarti, vermouth bianco, gin</p></li>
-        <li><h4>Tandem</h4><p>biancosarti, crodino</p></li>
-        <li><h4>Screwdriver</h4><p>vodka, succo d’arancia</p></li>
-        <li><h4>Alabama Slammer</h4><p>vodka, amaretto disaronno, southern comfort, succo d’arancia, granatina</p></li>
-        <li><h4>Long Island Ice Tea</h4><p>succo di limone, sciroppo di zucchero, vodka, rum chiaro, gin, triple sec, coca cola</p></li>
-        <li><h4>Japanese Ice Tea</h4><p>succo di limone, sciroppo di zucchero, vodka, rum chiaro, gin, liquore al melone, lemonsoda</p></li>
-        <li><h4>Sex on the Beach</h4><p>vodka, liquore alla pesca, succo d’arancia, succo di cranberry</p></li>
-        <li><h4>Tequila Sunrise</h4><p>tequila bianca, succo d’arancia, granatina</p></li>
-        <li><h4>Black Russian</h4><p>vodka, kahlúa</p></li>
-        <li><h4>Pimm’s</h4><p>pimm’s (liquore composto da gin, chinino, frutta ed erbe aromatiche), ginger ale</p></li>
-        <li><h4>Piña Colada</h4><p>rum chiaro, succo d’ananas, purea di cocco</p></li>
-        <li><h4>Dark ‘n’ Stormy</h4><p>rum goslings, ginger beer</p></li>
-        <li><h4>Cuba Libre</h4><p>rum scuro, coca cola</p></li>
-        <li><h4>Rum Cooler</h4><p>spicchi di lime e arancia, zucchero, rum chiaro, ginger ale</p></li>
-        <li><h4>Domenicano</h4><p>succo di limone, sciroppo di zucchero, rum scuro domenicano, rum chiaro, sciroppo al passion fruit</p></li>
-        <li><h4>Solero</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, vodka, sciroppo alla fragola, sciroppo al passion fruit</p></li>
-        <li><h4>Moscow Mule</h4><p>succo di lime, vodka, ginger beer</p></li>
-        <li><h4>Peppiniello</h4><p>succo di limone, sciroppo di zucchero, vodka, soda al pompelmo rosa</p></li>
-        <li><h4>Real Mojito</h4><p>succo di lime, sciroppo di zucchero, menta, havana 3, soda</p></li>
-        <li><h4>Lynchburg Lemonade</h4><p>succo di limone, sciroppo di zucchero, jack daniel’s, triple sec, lemonsoda</p></li>
-        <li><h4>Whisky &amp; Cola</h4><p>whisky, coca cola</p></li>
-        <li><h4>Julia</h4><p>succo di limone, sciroppo di zucchero, vodka, ginger ale, sciroppo al passion fruit</p></li>
-        <li><h4>Gallo Cedrone</h4><p>succo di limone, sciroppo di zucchero, bitter campari, cedrata</p></li>
-        <li><h4>Haribo</h4><p>succo di limone, sciroppo di zucchero, vodka, liquore alla liquirizia, ginger ale</p></li>
-        <li><h4>Zazà</h4><p>succo di limone, sciroppo di zucchero, rum scuro, rum scuro jamaicano, cedrata</p></li>
-      </ul>
-      <div class="mhead"><h3>Speciale</h3><span class="mprice">8,00 €</span></div>
-      <ul class="drinks">
-        <li><h4>Hugo</h4><p>liquore St. Germain, prosecco, soda, foglie di menta</p></li>
-      </ul>
-      </div>
-      <div class="panel" id="m-analcolici" role="tabpanel" aria-labelledby="t-analcolici">
-      <div class="mhead"><h3>Analcolici</h3><span class="mprice">6,00 €</span></div>
-      <ul class="drinks">
-        <li><h4>Shirley Temple</h4><p>ginger ale, granatina</p></li>
-        <li><h4>Virgin Colada</h4><p>succo d’ananas, purea al cocco</p></li>
-        <li><h4>Light Passion</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, sciroppo al passion fruit</p></li>
-        <li><h4>Virgin Mojito</h4><p>spicchi di lime, zucchero, menta, soda, ginger ale</p></li>
-        <li><h4>Purple Breeze</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, succo di mirtillo</p></li>
-        <li><h4>Florida</h4><p>succo di limone, sciroppo di zucchero, soda al pompelmo rosa, succo d’arancia</p></li>
-        <li><h4>Big Babol</h4><p>succo d’ananas, purea di cocco, sciroppo alla fragola</p></li>
-        <li><h4>Orange Beer</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, ginger beer, granatina</p></li>
-      </ul>
-      </div>
-      <div class="panel" id="m-birre" role="tabpanel" aria-labelledby="t-birre">
-      <div class="mhead"><h3>Birre alla spina</h3></div>
-      <table class="ptable"><thead><tr><th scope="col"><span class="sr">Birra</span></th><th scope="col">piccola</th><th scope="col">media</th></tr></thead><tbody><tr><th scope="row">Menabrea</th><td>4,00 €</td><td>5,00 €</td></tr><tr><th scope="row">Poretti 4 Luppoli</th><td>4,00 €</td><td>6,00 €</td></tr><tr><th scope="row">Poretti 6 Luppoli Rossa</th><td>4,00 €</td><td>6,50 €</td></tr><tr><th scope="row">Tucher Weizen</th><td>4,00 €</td><td>6,50 €</td></tr></tbody></table>
-      <div class="mhead"><h3>Birre in bottiglia</h3><span class="mnote">33 cl</span><span class="mprice">5,00 €</span></div>
-      <ul class="drinks compact">
-        <li><h4>Beck’s</h4></li>
-        <li><h4>Heineken</h4></li>
-        <li><h4>Forst</h4></li>
-        <li><h4>Budweiser</h4></li>
-        <li><h4>Messina Cristalli di Sale</h4></li>
-        <li><h4>Ichnusa Non Filtrata</h4></li>
-        <li><h4>Beck’s Blue</h4><p>analcolica</p></li>
-        <li><h4>Corona</h4></li>
-        <li><h4>Tennent’s</h4></li>
-        <li><h4>Ceres</h4></li>
-        <li><h4>Trip Hop</h4><p>birra IPA artigianale senza glutine — Birrificio Oltrepò</p></li>
-      </ul>
-      </div>
-      <div class="panel" id="m-vino" role="tabpanel" aria-labelledby="t-vino">
-      <div class="mhead"><h3>Vino</h3><span class="mprice">Calice 6,00 € · Bottiglia 30,00 €</span></div>
-      <div class="two"><div><h5>Rossi</h5><ul class="drinks compact one">
-        <li><h4>Valpolicella Ripasso</h4></li>
-        <li><h4>Petralava</h4><p>etna rosso doc</p></li>
-        <li><h4>Pernero Travaglino</h4><p>pinot nero dell’oltrepò pavese</p></li>
-      </ul></div><div><h5>Bianchi</h5><ul class="drinks compact one">
-        <li><h4>Ribolla Gialla</h4></li>
-        <li><h4>Gewurztraminer</h4></li>
-        <li><h4>Arneis</h4></li>
-        <li><h4>Falanghina</h4></li>
-        <li><h4>Riesling</h4><p>oltrepò pavese</p></li>
-      </ul></div></div>
-      <div class="mhead"><h3>Bollicine</h3></div>
-      <div class="two"><div><h5>Al calice</h5><ul class="drinks compact one"><li><h4>Astoria<span class="pr">6,00 €</span></h4><p>prosecco</p></li><li><h4>Franciacorta<span class="pr">7,00 €</span></h4><p>contadi castaldi brüt</p></li><li><h4>Franciacorta<span class="pr">7,00 €</span></h4><p>muratori brüt</p></li></ul></div><div><h5>Bottiglia</h5><ul class="drinks compact one"><li><h4>Astoria<span class="pr">25,00 €</span></h4><p>millesimato cuvée brüt</p></li><li><h4>Astoria<span class="pr">30,00 €</span></h4><p>galìe prosecco doc</p></li><li><h4>Franciacorta<span class="pr">35,00 €</span></h4><p>contadi castaldi brüt</p></li><li><h4>Franciacorta<span class="pr">35,00 €</span></h4><p>muratori brüt</p></li><li><h4>Ballabio<span class="pr">40,00 €</span></h4><p>farfalla metodo classico pinot nero oltrepò pavese</p></li></ul></div></div>
-      </div>
-      <div class="panel" id="m-altro" role="tabpanel" aria-labelledby="t-altro">
-      <div class="mhead"><h3>Altri drink</h3></div>
-      <ul class="drinks compact"><li><h4>Bibite<span class="pr">4,00 €</span></h4></li><li><h4>Amari &amp; grappe<span class="pr">4,50 €</span></h4></li><li><h4>Shot<span class="pr">da 2,50 €</span></h4></li></ul>
-      </div>
-    </div>
-    <p class="fine">Prezzi in euro. Per allergie o intolleranze chiedi al bancone: ti aiutiamo a scegliere.</p>
-  </div>
-</section>
-
 <section class="sec sec-light" id="aperitivo">
   <div class="wrap split split-rev">
     <div class="reveal">
-      <p class="eyebrow">Tutti i giorni</p>
-      <h2>Aperi<wbr>tivo</h2>
+      <p class="eyebrow">Tutti i giorni in Strada Nuova</p>
+      <h2>Aperitivo <span class="thin">a Pavia</span></h2>
       <p class="big"><span class="thin">dalle</span> 18:00 <span class="thin">alle</span> 21:30</p>
-      <ul class="prices">
-        <li><span>Aperitivo</span><b>€ 7</b></li>
-        <li><span>Aperitivo baby</span><b>€ 4</b></li>
-      </ul>
-      <p class="fine">In aggiunta al prezzo della consumazione.</p>
+      <p>Ordini da bere e aggiungi la formula aperitivo, anche in versione baby. Il modo migliore per cominciare la serata in Strada Nuova.</p>
       <a class="btn btn-dark" href="#prenota" data-occasione="Aperitivo"><svg><use href="#i-wa"/></svg>Prenota l’aperitivo</a>
     </div>
     <div class="art reveal">
@@ -269,7 +258,7 @@
   <div class="wrap feste reveal">
     <p class="eyebrow">Eventi privati</p>
     <h2><span class="thin">Si organizzano</span> feste di laurea <span class="thin">e</span> di compleanno</h2>
-    <p>Corona d’alloro in testa o candeline da spegnere: raccontaci quanti siete e che serata hai in mente, al resto pensiamo noi.</p>
+    <p>Corona d’alloro in testa o candeline da spegnere: raccontaci quanti siete e che serata hai in mente. Per la tua festa di laurea o di compleanno a Pavia, al resto pensiamo noi.</p>
     <div class="cta">
       <a class="btn" href="#prenota" data-occasione="Festa di laurea"><svg><use href="#i-wa"/></svg>Organizza la tua festa</a>
       <a class="btn btn-ghost" href="tel:+393356435890"><svg><use href="#i-tel"/></svg>Chiamaci</a>
@@ -305,7 +294,126 @@
   </div>
 </section>
 
-<section class="sec" id="social">
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">La carta</p>
+        <h2><span class="thin">Drinks</span> &amp; Cocktails</h2>
+      </div>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Sezioni del menu">
+      <button role="tab" id="t-cocktail" aria-controls="m-cocktail" aria-selected="true">Cocktail</button>
+      <button role="tab" id="t-analcolici" aria-controls="m-analcolici" aria-selected="false">Analcolici</button>
+      <button role="tab" id="t-birre" aria-controls="m-birre" aria-selected="false">Birre</button>
+      <button role="tab" id="t-vino" aria-controls="m-vino" aria-selected="false">Vino &amp; Bollicine</button>
+      <button role="tab" id="t-altro" aria-controls="m-altro" aria-selected="false">Altro</button>
+    </div>
+    <div class="panels">
+      <div class="panel" id="m-cocktail" role="tabpanel" aria-labelledby="t-cocktail">
+      <div class="mhead"><h3>Cocktail</h3></div>
+      <ul class="drinks">
+        <li><h4>White Negroni</h4><p>biancosarti, vermouth bianco, gin</p></li>
+        <li><h4>Tandem</h4><p>biancosarti, crodino</p></li>
+        <li><h4>Screwdriver</h4><p>vodka, succo d’arancia</p></li>
+        <li><h4>Alabama Slammer</h4><p>vodka, amaretto disaronno, southern comfort, succo d’arancia, granatina</p></li>
+        <li><h4>Long Island Ice Tea</h4><p>succo di limone, sciroppo di zucchero, vodka, rum chiaro, gin, triple sec, coca cola</p></li>
+        <li><h4>Japanese Ice Tea</h4><p>succo di limone, sciroppo di zucchero, vodka, rum chiaro, gin, liquore al melone, lemonsoda</p></li>
+        <li><h4>Sex on the Beach</h4><p>vodka, liquore alla pesca, succo d’arancia, succo di cranberry</p></li>
+        <li><h4>Tequila Sunrise</h4><p>tequila bianca, succo d’arancia, granatina</p></li>
+        <li><h4>Black Russian</h4><p>vodka, kahlúa</p></li>
+        <li><h4>Pimm’s</h4><p>pimm’s (liquore composto da gin, chinino, frutta ed erbe aromatiche), ginger ale</p></li>
+        <li><h4>Piña Colada</h4><p>rum chiaro, succo d’ananas, purea di cocco</p></li>
+        <li><h4>Dark ‘n’ Stormy</h4><p>rum goslings, ginger beer</p></li>
+        <li><h4>Cuba Libre</h4><p>rum scuro, coca cola</p></li>
+        <li><h4>Rum Cooler</h4><p>spicchi di lime e arancia, zucchero, rum chiaro, ginger ale</p></li>
+        <li><h4>Domenicano</h4><p>succo di limone, sciroppo di zucchero, rum scuro domenicano, rum chiaro, sciroppo al passion fruit</p></li>
+        <li><h4>Solero</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, vodka, sciroppo alla fragola, sciroppo al passion fruit</p></li>
+        <li><h4>Moscow Mule</h4><p>succo di lime, vodka, ginger beer</p></li>
+        <li><h4>Peppiniello</h4><p>succo di limone, sciroppo di zucchero, vodka, soda al pompelmo rosa</p></li>
+        <li><h4>Real Mojito</h4><p>succo di lime, sciroppo di zucchero, menta, havana 3, soda</p></li>
+        <li><h4>Lynchburg Lemonade</h4><p>succo di limone, sciroppo di zucchero, jack daniel’s, triple sec, lemonsoda</p></li>
+        <li><h4>Whisky &amp; Cola</h4><p>whisky, coca cola</p></li>
+        <li><h4>Julia</h4><p>succo di limone, sciroppo di zucchero, vodka, ginger ale, sciroppo al passion fruit</p></li>
+        <li><h4>Gallo Cedrone</h4><p>succo di limone, sciroppo di zucchero, bitter campari, cedrata</p></li>
+        <li><h4>Haribo</h4><p>succo di limone, sciroppo di zucchero, vodka, liquore alla liquirizia, ginger ale</p></li>
+        <li><h4>Zazà</h4><p>succo di limone, sciroppo di zucchero, rum scuro, rum scuro jamaicano, cedrata</p></li>
+        <li><h4>Hugo</h4><p>liquore St. Germain, prosecco, soda, foglie di menta</p></li>
+      </ul>
+      </div>
+      <div class="panel" id="m-analcolici" role="tabpanel" aria-labelledby="t-analcolici">
+      <div class="mhead"><h3>Analcolici</h3></div>
+      <ul class="drinks">
+        <li><h4>Shirley Temple</h4><p>ginger ale, granatina</p></li>
+        <li><h4>Virgin Colada</h4><p>succo d’ananas, purea al cocco</p></li>
+        <li><h4>Light Passion</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, sciroppo al passion fruit</p></li>
+        <li><h4>Virgin Mojito</h4><p>spicchi di lime, zucchero, menta, soda, ginger ale</p></li>
+        <li><h4>Purple Breeze</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, succo di mirtillo</p></li>
+        <li><h4>Florida</h4><p>succo di limone, sciroppo di zucchero, soda al pompelmo rosa, succo d’arancia</p></li>
+        <li><h4>Big Babol</h4><p>succo d’ananas, purea di cocco, sciroppo alla fragola</p></li>
+        <li><h4>Orange Beer</h4><p>succo di limone, sciroppo di zucchero, succo d’arancia, ginger beer, granatina</p></li>
+      </ul>
+      </div>
+      <div class="panel" id="m-birre" role="tabpanel" aria-labelledby="t-birre">
+      <div class="mhead"><h3>Birre alla spina</h3><span class="mnote">piccola o media</span></div>
+      <ul class="drinks compact">
+        <li><h4>Menabrea</h4></li>
+        <li><h4>Poretti 4 Luppoli</h4></li>
+        <li><h4>Poretti 6 Luppoli Rossa</h4></li>
+        <li><h4>Tucher Weizen</h4></li>
+      </ul>
+      <div class="mhead"><h3>Birre in bottiglia</h3><span class="mnote">33 cl</span></div>
+      <ul class="drinks compact">
+        <li><h4>Beck’s</h4></li>
+        <li><h4>Heineken</h4></li>
+        <li><h4>Forst</h4></li>
+        <li><h4>Budweiser</h4></li>
+        <li><h4>Messina Cristalli di Sale</h4></li>
+        <li><h4>Ichnusa Non Filtrata</h4></li>
+        <li><h4>Beck’s Blue</h4><p>analcolica</p></li>
+        <li><h4>Corona</h4></li>
+        <li><h4>Tennent’s</h4></li>
+        <li><h4>Ceres</h4></li>
+        <li><h4>Trip Hop</h4><p>birra IPA artigianale senza glutine — Birrificio Oltrepò</p></li>
+      </ul>
+      </div>
+      <div class="panel" id="m-vino" role="tabpanel" aria-labelledby="t-vino">
+      <div class="mhead"><h3>Vino</h3><span class="mnote">al calice o in bottiglia</span></div>
+      <div class="two"><div><h5>Rossi</h5><ul class="drinks compact one">
+        <li><h4>Valpolicella Ripasso</h4></li>
+        <li><h4>Petralava</h4><p>etna rosso doc</p></li>
+        <li><h4>Pernero Travaglino</h4><p>pinot nero dell’oltrepò pavese</p></li>
+      </ul></div><div><h5>Bianchi</h5><ul class="drinks compact one">
+        <li><h4>Ribolla Gialla</h4></li>
+        <li><h4>Gewurztraminer</h4></li>
+        <li><h4>Arneis</h4></li>
+        <li><h4>Falanghina</h4></li>
+        <li><h4>Riesling</h4><p>oltrepò pavese</p></li>
+      </ul></div></div>
+      <div class="mhead"><h3>Bollicine</h3><span class="mnote">al calice o in bottiglia</span></div>
+      <ul class="drinks compact">
+        <li><h4>Astoria</h4><p>prosecco</p></li>
+        <li><h4>Astoria</h4><p>millesimato cuvée brüt</p></li>
+        <li><h4>Astoria</h4><p>galìe prosecco doc</p></li>
+        <li><h4>Franciacorta</h4><p>contadi castaldi brüt</p></li>
+        <li><h4>Franciacorta</h4><p>muratori brüt</p></li>
+        <li><h4>Ballabio</h4><p>farfalla metodo classico pinot nero oltrepò pavese</p></li>
+      </ul>
+      </div>
+      <div class="panel" id="m-altro" role="tabpanel" aria-labelledby="t-altro">
+      <div class="mhead"><h3>Altri drink</h3></div>
+      <ul class="drinks compact">
+        <li><h4>Bibite</h4></li>
+        <li><h4>Amari &amp; grappe</h4></li>
+        <li><h4>Shot</h4></li>
+      </ul>
+      </div>
+    </div>
+    <p class="fine">Per allergie o intolleranze chiedi al bancone: ti aiutiamo a scegliere.</p>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="social">
   <div class="wrap">
     <div class="sec-head reveal">
       <div>
@@ -334,6 +442,25 @@
         <li><a href="https://wa.me/393356435890" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span><b>WhatsApp</b>Info e prenotazioni al volo</span><svg class="go"><use href="#i-arrow"/></svg></a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Safar%C3%A0%20Cocktail%20Bar%2C%20Strada%20Nuova%2030%2FC%2C%20Pavia" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span><b>Google Maps</b>Leggi o lascia una recensione</span><svg class="go"><use href="#i-arrow"/></svg></a></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div class="sec-head reveal">
+      <div>
+        <p class="eyebrow">Domande frequenti</p>
+        <h2><span class="thin">Buono a</span> sapersi</h2>
+      </div>
+    </div>
+    <div class="faq-list">
+      <details class="reveal"><summary>Dove si trova il Safarà?</summary><p>In Strada Nuova 30/C, nel centro storico di Pavia (27100).</p></details>
+      <details class="reveal"><summary>Quali sono gli orari di apertura?</summary><p>Siamo aperti tutti i giorni dalle 18:00. Da domenica a giovedì chiudiamo all’1:00, venerdì e sabato alle 3:00.</p></details>
+      <details class="reveal"><summary>Fate l’aperitivo?</summary><p>Sì, tutti i giorni dalle 18:00 alle 21:30: ordini da bere e aggiungi la formula aperitivo, disponibile anche in versione baby.</p></details>
+      <details class="reveal"><summary>Si può prenotare un tavolo?</summary><p>Sì. Puoi scriverci su WhatsApp dal modulo di prenotazione di questa pagina oppure chiamare Davide (335 643 5890) o Stefano (338 595 2124).</p></details>
+      <details class="reveal"><summary>Organizzate feste di laurea e di compleanno?</summary><p>Sì, organizziamo feste di laurea e di compleanno. Scrivici quanti siete e la data: ti rispondiamo con la proposta più adatta.</p></details>
+      <details class="reveal"><summary>Avete cocktail analcolici e opzioni senza glutine?</summary><p>In carta trovi otto cocktail analcolici, una birra analcolica e una IPA artigianale senza glutine del Birrificio Oltrepò. Per allergie o intolleranze chiedi al bancone.</p></details>
     </div>
   </div>
 </section>
@@ -410,7 +537,6 @@
       <li><a href="https://wa.me/393356435890" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a></li>
     </ul>
     <p class="fine">
-      <a href="Menu_Safara.pdf" target="_blank" rel="noopener">Menu PDF</a> ·
       <a href="Elenco_aiuti_ricevuti_Le_Iene.pdf" target="_blank" rel="noopener">Aiuti ricevuti</a> ·
       Questo sito non usa cookie di profilazione né strumenti di tracciamento.
     </p>

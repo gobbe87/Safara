@@ -15,14 +15,15 @@ Nuova versione statica di [safarapavia.com](https://www.safarapavia.com/): una s
 
 ## Modifiche frequenti
 
-- **Menu e prezzi**: in `index.html`, dentro `<div class="panels">`. Ogni voce è un `<li><h4>Nome</h4><p>ingredienti</p></li>`. Ricordati di sostituire anche `Menu_Safara.pdf` mantenendo lo stesso nome.
-- **Orari**: vanno aggiornati in tre punti — la tabella `#hours` e il blocco `openingHoursSpecification` in `index.html`, e l’elenco `HOURS` in cima a `js/main.js` (da cui dipende l’indicatore «Aperto ora»).
+- **Menu**: in `index.html`, dentro `<div class="panels">`. Ogni voce è un `<li><h4>Nome</h4><p>ingredienti</p></li>`. Sul sito il menu è volutamente senza prezzi; `Menu_Safara.pdf` (con i prezzi) non è più linkato dalla pagina ma resta raggiungibile per i QR code: quando cambia, sostituiscilo mantenendo lo stesso nome.
+- **Domande frequenti**: le risposte compaiono due volte in `index.html`, nella sezione `#faq` e nel blocco `FAQPage` dei dati strutturati: vanno tenute uguali.
+- **Orari**: vanno aggiornati in quattro punti — la tabella `#hours`, il blocco `openingHoursSpecification` e la risposta sugli orari nelle domande frequenti in `index.html`, e l’elenco `HOURS` in cima a `js/main.js` (da cui dipende l’indicatore «Aperto ora»).
 - **Numero WhatsApp, profilo Instagram, indirizzo della mappa**: costanti in cima a `js/main.js`; i link nei testi sono in `index.html`.
 
 ## Social
 
 - Anteprima del link (Open Graph) per WhatsApp, Facebook, Instagram e Telegram: immagine `assets/img/og.jpg`.
-- Dati strutturati `BarOrPub` per Google (indirizzo, orari, menu, profili social).
+- Dati strutturati `BarOrPub` e `FAQPage` per Google (indirizzo, orari, menu, profili social, domande frequenti).
 - Prenotazione: il modulo compone un messaggio e apre WhatsApp, senza inviare dati ad alcun server.
 - Ultimi post Instagram e mappa Google vengono caricati solo dopo il clic del visitatore: prima di allora il sito non contatta servizi esterni e non imposta cookie, quindi non serve un banner cookie.
 
