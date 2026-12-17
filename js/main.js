@@ -95,6 +95,21 @@
   updateStatus();
   setInterval(updateStatus, 60000);
 
+  /* ----- avviso in cima alla pagina ----- */
+  var notice = $('#notice');
+  if (notice) {
+    var noticeText = notice.textContent.replace('×', '').trim();
+    var until = notice.dataset.until;
+    var today = new Date().toISOString().slice(0, 10);
+    var dismissed = false;
+    try { dismissed = sessionStorage.getItem('safara-notice') === noticeText; } catch (e) {}
+    if (noticeText && (!until || today <= until) && !dismissed) notice.hidden = false;
+    $('button', notice).addEventListener('click', function () {
+      notice.hidden = true;
+      try { sessionStorage.setItem('safara-notice', noticeText); } catch (e) {}
+    });
+  }
+
   /* ----- navigazione mobile ----- */
   var burger = $('.burger'), nav = $('#nav');
   function setNav(open) {
