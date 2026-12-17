@@ -230,7 +230,7 @@ h1 .thin { display: block; white-space: nowrap; }
 .ig p:not(.fine) { color: #d0c9bd; max-width: 30em; }
 .ig-embed { padding: 14px; display: grid; justify-items: center; align-content: start; gap: 12px; }
 .ig-embed .instagram-media { margin: 0 !important; width: 100% !important; max-width: 540px !important; min-width: 0 !important; background: #fff; border-radius: 10px; color: #1c1a18; padding: 18px; }
-.channels { display: grid; gap: 10px; }
+.channels { display: grid; gap: 10px; align-content: start; }
 .channels a { display: flex; align-items: center; gap: 16px; min-height: 68px; padding: 12px 18px; border: 1px solid var(--line); border-radius: var(--r); background: var(--bg-3); text-decoration: none; transition: border-color .2s, background .2s, transform .2s; }
 .channels a:hover { border-color: var(--ink); background: var(--bg); transform: translateX(4px); }
 .channels svg { width: 26px; height: 26px; flex: none; color: var(--teal); }
