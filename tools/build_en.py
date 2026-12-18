@@ -57,6 +57,8 @@ TEXT = [
     ('<span class="thin">Benvenuti</span> al Safarà', '<span class="thin">Welcome</span> to Safarà', 1),
     ("Un bancone, luci basse e bicchieri alti: da noi si viene per bere bene e stare in compagnia, a due passi dall’Università, lungo la via più viva del centro.",
      "A bar counter, low lights and tall glasses: people come here for good drinks and good company, a short walk from the University, on the liveliest street in the old town.", 1),
+    ("Il Safarà è uno dei locali storici di Strada Nuova: da queste sale sono passate generazioni di studenti e di pavesi, tra aperitivi, feste di laurea e serate finite tardi. Dal 2016 lo guidiamo noi: dieci anni di nuova gestione, con il locale rinnovato da cima a fondo e l’anima di sempre.",
+     "Safarà is one of the historic bars of Strada Nuova: generations of students and locals have passed through these rooms, between aperitivo, graduation parties and late nights. We have been running it since 2016: ten years of new management, with the bar renovated from top to bottom and the same soul as ever.", 1),
     ("Dietro al banco ci siamo noi, Davide e Stefano, con una carta di classici, signature della casa e analcolici pensati con la stessa cura. Si comincia con l’aperitivo e si va avanti fino a notte.",
      "Behind the counter you’ll find us, Davide and Stefano, with a list of classics, house signatures and alcohol-free drinks made with the same care. It starts with aperitivo and goes on into the night.", 1),
     ("<span>aperti tutti i giorni</span>", "<span>open every day</span>", 1),
