@@ -42,8 +42,8 @@ TEXT = [
 
     ("Aperto tutti i giorni dalle 18:00</span></p>", "Open every day from 18:00</span></p>", 1),
     ("Safarà · Cocktail bar a Pavia", "Safarà · Cocktail bar in Pavia", 1),
-    ("Safarà è il cocktail bar di <strong>Strada Nuova</strong>, nel cuore di Pavia. Drink fatti come si deve, aperitivo fino alle 21:30 e serate che finiscono tardi.",
-     "Safarà is the cocktail bar on <strong>Strada Nuova</strong>, in the heart of Pavia. Properly made drinks, aperitivo until 21:30 and nights that end late.", 1),
+    ("Safarà è il cocktail bar di <strong>Strada Nuova</strong>, nel cuore di Pavia. Grandi classici e signature della casa, aperitivo fino alle 21:30 e serate che finiscono tardi.",
+     "Safarà is the cocktail bar on <strong>Strada Nuova</strong>, in the heart of Pavia. Great classics and house signatures, aperitivo until 21:30 and nights that end late.", 1),
     ("Prenota un tavolo", "Book a table", 1),
     ("Guarda il menu", "See the menu", 1),
     ('aria-label="Seguici sui social"', 'aria-label="Follow us on social media"', 1),
